@@ -1,6 +1,6 @@
 {
   "name": "apicarto",
-  "version": "v2.10.6",
+  "version": "v2.10.7",
   "main": "index.js",
   "type": "module",
   "scripts": {

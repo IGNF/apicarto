@@ -1,7 +1,7 @@
 openapi: 3.1.0
 
 info:
-  version: '2.10.6'
+  version: '2.10.7'
   title: Module BDUni
   description: >
 
